@@ -1,0 +1,24 @@
+# ==============================================================================
+# E-Commerce Product Recommendation Engine — Backend Dependencies
+# Verified Environment: Python 3.10.8 (Windows x86_64)
+# ==============================================================================
+
+# --- Web API & Validation ---
+fastapi==0.115.14
+uvicorn[standard]==0.34.3
+pydantic==2.14.4
+python-dotenv==1.2.5
+
+# --- Data Processing & Storage ---
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==19.0.1
+
+# --- Machine Learning & Similarity Search ---
+scikit-learn==1.6.1
+lightgbm==4.7.0
+faiss-cpu==1.16.1
+
+# --- Testing ---
+pytest==8.4.2
+httpx==0.28.1

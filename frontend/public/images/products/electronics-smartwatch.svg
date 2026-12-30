@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Smartwatch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5fb"/>
+      <stop offset="100%" stop-color="#e2ebf8"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="330" cy="52" r="76" fill="#2563eb" opacity="0.06"/>
+  <circle cx="64" cy="248" r="58" fill="#2563eb" opacity="0.05"/>
+  <ellipse cx="200" cy="236" rx="92" ry="12" fill="url(#shadow)"/>
+  
+          <rect x="176" y="64" width="48" height="44" rx="8" fill="#334155"/>
+          <rect x="176" y="186" width="48" height="44" rx="8" fill="#334155"/>
+          <rect x="156" y="100" width="88" height="94" rx="22" fill="#1e3a8a"/>
+          <rect x="164" y="108" width="72" height="78" rx="16" fill="#0f172a"/>
+          <circle cx="200" cy="147" r="24" fill="none" stroke="#2563eb" stroke-width="5" stroke-dasharray="110 40"/>
+          <text x="200" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">10:09</text>
+          <rect x="244" y="130" width="7" height="22" rx="3" fill="#cbd5e1"/>
+  <text x="200" y="274" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#64748b">SMARTWATCH</text>
+</svg>
